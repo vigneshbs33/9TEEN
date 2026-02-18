@@ -3,6 +3,46 @@
    Breakpoints: 1200px | 1024px | 768px | 480px | 360px
    ============================================================ */
 
+/* ─── MOBILE BLOCKER (Default Hidden) ─── */
+.mobile-only-blocker {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: #000;
+    z-index: 9999;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.blocker-content h2 {
+    font-family: var(--font-secondary);
+    font-size: 2rem;
+    color: #fff;
+    margin-bottom: 10px;
+    line-height: 1.2;
+}
+
+.blocker-content p {
+    font-family: var(--font-primary);
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 1rem;
+}
+
+.blocker-logo {
+    font-family: var(--font-secondary);
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: var(--blood-light);
+    margin-bottom: 30px;
+    letter-spacing: 2px;
+}
+
 /* ─── MOBILE MENU OVERLAY (Global, not in media query) ─── */
 /* ─── MOBILE MENU OVERLAY (Global, not in media query) ─── */
 .mobile-menu-overlay {
@@ -1135,6 +1175,11 @@
    MOBILE-ONLY ANIMATION STYLES  (≤768px)
    ============================================================ */
 @media screen and (max-width: 768px) {
+
+    /* ─── MOBILE BLOCKER (ACTIVE) ─── */
+    .mobile-only-blocker {
+        display: flex !important;
+    }
 
     /* ── Navbar — hamburger on mobile only ── */
     .links {
