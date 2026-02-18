@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>9TEEN | India's Best-Kept Musical Secret</title>
+    <meta name="description"
+        content="Official website of 9TEEN - The 'Gen-Z Nostalgia' indie-pop band from Vizag. Blending Bollywood hits with Western pop since 2017.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;900&family=Syne:wght@400;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="footer.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+
+<body>
+    <div class="cursor"></div>
+
+    <!-- Loader -->
+    <div class="loader">
+        <div class="loader-content">
+            <div class="loader-text">9TEEN</div>
+            <div class="loader-bar">
+                <div class="loader-progress-bar"></div>
+            </div>
+            <div class="loader-progress">0%</div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">9TEEN</div>
+        <div class="links">
+            <a href="#about">Band</a>
+            <a href="#music">Discography</a>
+            <a href="#bento">Trio</a>
+
+            <a href="#contact">Connect</a>
+        </div>
+        <div class="menu-btn">Menu</div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay">
+        <div class="close-menu-btn">CLOSE</div>
+        <div class="mobile-nav-links">
+            <a href="#about" class="mobile-nav-link">Band</a>
+            <a href="#music" class="mobile-nav-link">Discography</a>
+            <a href="#bento" class="mobile-nav-link">Trio</a>
+            <a href="#contact" class="mobile-nav-link">Connect</a>
+        </div>
+    </div>
+
+    <!-- 1. Hero Section with Canvas -->
+    <section id="hero" class="hero-section">
+        <canvas id="hero-canvas"></canvas>
+        <div class="hero-overlay">
+            <h1 class="hero-title">9TEEN</h1>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main>
+        <!-- 2. About Section (We are 9teen) -->
+        <section id="about" class="content-section" data-bgcolor="#050505">
+            <div class="container">
+                <div class="about-creative-wrapper">
+                    <!-- Massive Text Background -->
+                    <div class="massive-bg-text">9TEEN</div>
+
+                    <div class="about-content-layer">
+                        <div class="about-visual-parallax">
+                            <!-- Awwards Style Image Mask -->
+                            <div class="image-reveal-mask">
+                                <img src="assets/9teen1.jpeg" alt="The 9teen Band"
+                                    class="visual-box parallax-img main-band-pic">
+                            </div>
+                        </div>
+                        <div class="about-text-block">
+                            <h2 class="section-title">WE ARE <span class="highlight">9TEEN</span></h2>
+                            <p class="lead-text">India’s Best-Kept Musical Secret. <br> An indie-pop revolution hailing
+                                from <span class="text-white">Visakhapatnam</span>.</p>
+                            <div class="separator-line"></div>
+                            <p class="sub-text">Creating "Gen-Z Nostalgia" by blending 90s Bollywood hits with Western
+                                pop melodies. Formed in 2017, we redefine acoustic harmony.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Music Section (Discography) - MOVED UP -->
+        <section id="music" class="content-section" data-bgcolor="#111">
+            <div class="container">
+                <div class="music-grid">
+                    <div class="music-content">
+                        <h2 class="section-title">Discography</h2>
+                        <div class="music-list">
+                            <div class="track-item"
+                                data-gradient="conic-gradient(from 0deg, #ff0055, #00d4ff, #ff0055)">
+                                <div class="track-num">01</div>
+                                <div class="track-name">Hi (Debut Original)</div>
+                                <div class="track-time">Viral Hit</div>
+                            </div>
+                            <div class="track-item"
+                                data-gradient="conic-gradient(from 0deg, #000000, #434343, #000000)">
+                                <div class="track-num">02</div>
+                                <div class="track-name">Ahista Ahista</div>
+                                <div class="track-time">2024</div>
+                            </div>
+                            <div class="track-item"
+                                data-gradient="conic-gradient(from 0deg, #ffffff, #8e9eab, #ffffff)">
+                                <div class="track-num">03</div>
+                                <div class="track-name">Saalo Se</div>
+                                <div class="track-time">2024</div>
+                            </div>
+                            <div class="track-item"
+                                data-gradient="conic-gradient(from 0deg, #2c3e50, #bdc3c7, #2c3e50)">
+                                <div class="track-num">04</div>
+                                <div class="track-name">Hichkiyan</div>
+                                <div class="track-time">2025</div>
+                            </div>
+                            <div class="track-item"
+                                data-gradient="conic-gradient(from 0deg, #ff9966, #ff5e62, #ff9966)">
+                                <div class="track-num">05</div>
+                                <div class="track-name">Kabhi Kabhi</div>
+                                <div class="track-time">2025</div>
+                            </div>
+                            <div class="track-item"
+                                data-gradient="conic-gradient(from 0deg, #56ab2f, #a8e063, #56ab2f)">
+                                <div class="track-num">06</div>
+                                <div class="track-name">Dekha Tumko Jabse</div>
+                                <div class="track-time">2025</div>
+                            </div>
+                        </div>
+                        <div style="margin-top: 30px; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 20px;">
+                            <p style="color: #fff; opacity: 0.7; font-size: 0.9rem; margin-bottom: 5px;">VIRAL HITS</p>
+                            <p style="color: #fff; font-size: 1.1rem;">"Aankhon Mein Doob Jaane Ko" <span
+                                    style="opacity: 0.5;">(40M+ Streams)</span></p>
+                            <p style="color: #fff; font-size: 1.1rem;">"Saath Hum Jo Chale" <span
+                                    style="opacity: 0.5;">(Acoustic)</span></p>
+                        </div>
+                    </div>
+                    <div class="music-visual">
+                        <div class="disk-wrapper">
+                            <div class="disk-visual"></div>
+                        </div>
+                        <div class="track-info-floating">
+                            <span class="now-playing">LATEST RELEASE</span>
+                            <h3 class="active-track-name">DEKHA TUMKO JABSE</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. 3D Carousal (Circular Gallery) -->
+        <section id="circular-gallery" class="content-section" style="position: relative; z-index: 10;">
+            <div class="gallery-sticky-container">
+                <div class="circular-gallery-viewport">
+                    <div class="circular-gallery-track">
+                        <!-- Original 7 Cards Corrected -->
+                        <div class="gallery-card">
+                            <img src="assets/9teen1.jpeg" alt="Our Spark">
+                            <div class="gallery-overlay">
+                                <h3>Our Spark</h3>
+                                <p>Where it all began</p>
+                            </div>
+                        </div>
+                        <div class="gallery-card">
+                            <img src="assets/9teen2.jpeg" alt="First Date">
+                            <div class="gallery-overlay">
+                                <h3>First Date</h3>
+                                <p>Nervous smiles</p>
+                            </div>
+                        </div>
+                        <div class="gallery-card">
+                            <img src="assets/9teen3.jpeg" alt="Late Nights">
+                            <div class="gallery-overlay">
+                                <h3>Late Nights</h3>
+                                <p>Talking till dawn</p>
+                            </div>
+                        </div>
+                        <div class="gallery-card">
+                            <img src="assets/9teen4.jpeg" alt="Adventures">
+                            <div class="gallery-overlay">
+                                <h3>Adventures</h3>
+                                <p>Exploring the city</p>
+                            </div>
+                        </div>
+                        <div class="gallery-card">
+                            <img src="assets/9teen5.jpeg" alt="Beats">
+                            <div class="gallery-overlay">
+                                <h3>Quiet Moments</h3>
+                                <p>Just us</p>
+                            </div>
+                        </div>
+                        <div class="gallery-card">
+                            <img src="assets/9teen6.jpeg" alt="Laughter">
+                            <div class="gallery-overlay">
+                                <h3>Laughter</h3>
+                                <p>Uncontrollable joy</p>
+                            </div>
+                        </div>
+
+                        <!-- NEW IMAGES Corrected -->
+                        <div class="gallery-card">
+                            <img src="assets/9teen7.jpeg" alt="The Vibe">
+                            <div class="gallery-overlay">
+                                <h3>The Vibe</h3>
+                                <p>Unmatched energy</p>
+                            </div>
+                        </div>
+                        <div class="gallery-card">
+                            <img src="assets/9teen8.jpeg" alt="Close">
+                            <div class="gallery-overlay">
+                                <h3>Close</h3>
+                                <p>Heartbeat sync</p>
+                            </div>
+                        </div>
+                        <div class="gallery-card">
+                            <img src="assets/9teen9.jpeg" alt="Forever">
+                            <div class="gallery-overlay">
+                                <h3>Forever</h3>
+                                <p>Written in stars</p>
+                            </div>
+                        </div>
+                        <div class="gallery-card">
+                            <img src="assets/9teen10.jpeg" alt="Pulse">
+                            <div class="gallery-overlay">
+                                <h3>Pulse</h3>
+                                <p>Living fast</p>
+                            </div>
+                        </div>
+                        <div class="gallery-card">
+                            <img src="assets/9teen11.jpeg" alt="Everything">
+                            <div class="gallery-overlay">
+                                <h3>Everything</h3>
+                                <p>You are my world</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </section>
+
+        <!-- 5. Trio (Bento Section) -->
+        <section id="bento" class="content-section">
+            <div class="container">
+                <h2 class="section-title">The Trio</h2>
+                <div class="bento-grid">
+                    <div class="bento-item bento-large">
+                        <img src="assets/9teen6.jpeg" alt="The Band">
+                        <div class="bento-label">Since 2017</div>
+                    </div>
+                    <div class="bento-item">
+                        <img src="assets/9teen2.jpeg" alt="Lav Jaiswal">
+                        <div class="bento-label">Lav - Vocals/Guitar</div>
+                    </div>
+                    <div class="bento-item">
+                        <img src="assets/9teen3.jpeg" alt="Abhilash Murala">
+                        <div class="bento-label">Abhilash - Vocals</div>
+                    </div>
+                    <div class="bento-item bento-wide">
+                        <img src="assets/9teen4.jpeg" alt="Arun O'Conner">
+                        <div class="bento-label">Arun - Production</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Velocity Scroll (Marquee Text) -->
+        <section id="velocity-marquee" class="marquee-section-multi chaotic-mode">
+            <!-- Row 1: Blood Red + Negative Rotation -->
+            <div class="marquee-row rotate-neg" data-speed="1.2">
+                <div class="marquee-content text-blood">
+                    <span>BLOOD • PASSION • RHYTHM • 9TEEN • </span>
+                    <span>BLOOD • PASSION • RHYTHM • 9TEEN • </span>
+                    <span>BLOOD • PASSION • RHYTHM • 9TEEN • </span>
+                    <span>BLOOD • PASSION • RHYTHM • 9TEEN • </span>
+                </div>
+            </div>
+
+            <!-- Row 2: Solid White + Positive Rotation + Overlap -->
+            <div class="marquee-row rotate-pos overlap-top" data-speed="-1.5">
+                <div class="marquee-content text-white-solid">
+                    <span>VIZAG'S FINEST • ACOUSTIC SOUL • </span>
+                    <span>VIZAG'S FINEST • ACOUSTIC SOUL • </span>
+                    <span>VIZAG'S FINEST • ACOUSTIC SOUL • </span>
+                    <span>VIZAG'S FINEST • ACOUSTIC SOUL • </span>
+                </div>
+            </div>
+
+            <!-- Row 3: Hollow + Zero Rotation -->
+            <div class="marquee-row rotate-zero" data-speed="1.8">
+                <div class="marquee-content text-hollow">
+                    <span>GEN-Z NOSTALGIA • LIVE & LOUD • </span>
+                    <span>GEN-Z NOSTALGIA • LIVE & LOUD • </span>
+                    <span>GEN-Z NOSTALGIA • LIVE & LOUD • </span>
+                    <span>GEN-Z NOSTALGIA • LIVE & LOUD • </span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Scroll Triggered Cards (Hybrid Section) -->
+        <section id="hybrid" class="content-section" style="padding: 0;">
+            <div class="hybrid-scroll-container">
+                <div class="hybrid-wrapper">
+                    <div class="hybrid-card">
+                        <img src="assets/9teen1.jpeg" alt="Nostalgia">
+                        <div class="card-text">NOSTALGIA</div>
+                    </div>
+                    <div class="hybrid-card">
+                        <img src="assets/9teen2.jpeg" alt="Harmony">
+                        <div class="card-text">HARMONY</div>
+                    </div>
+                    <div class="hybrid-card">
+                        <img src="assets/9teen5.jpeg" alt="Acoustic">
+                        <div class="card-text">ACOUSTIC</div>
+                    </div>
+                    <div class="hybrid-card">
+                        <img src="assets/9teen6.jpeg" alt="Soul">
+                        <div class="card-text">SOUL</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- 9. Visuals (Gallery) -->
+        <section id="gallery" class="content-section" data-bgcolor="#0a0a0a">
+            <div class="container">
+                <h2 class="section-title">Visuals</h2>
+                <div class="gallery-grid">
+                    <img src="assets/9teen2.jpeg" alt="9teen Vibing" class="gallery-item item-1">
+                    <img src="assets/9teen3.jpeg" alt="Live Performance" class="gallery-item item-2">
+                    <img src="assets/9teen4.jpeg" alt="Studio Session" class="gallery-item item-3">
+                    <img src="assets/9teen5.jpeg" alt="Acoustic Set" class="gallery-item item-4">
+                </div>
+            </div>
+        </section>
+
+        <!-- 10. Remaining Sections (Scroll Effect + Footer) -->
+        <section id="scroll-effect" class="content-section">
+            <div class="container">
+                <div class="reveal-text">
+                    <span>GEN-Z NOSTALGIA.</span><br>
+                    <span>FROM VIZAG TO THE WORLD.</span><br>
+                    <span>THE 9TEEN ERA.</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- PREMIUM FOOTER MASTERPIECE -->
+        <section id="contact" class="footer-premium">
+            <!-- 1. Infinite Ticker Tape -->
+            <div class="footer-ticker-wrap">
+                <div class="footer-ticker">
+                    <span>9TEEN • THE NEW WAVE • VIZAG'S FINEST • ACOUSTIC SOUL • </span>
+                    <span>9TEEN • THE NEW WAVE • VIZAG'S FINEST • ACOUSTIC SOUL • </span>
+                    <span>9TEEN • THE NEW WAVE • VIZAG'S FINEST • ACOUSTIC SOUL • </span>
+                    <span>9TEEN • THE NEW WAVE • VIZAG'S FINEST • ACOUSTIC SOUL • </span>
+                </div>
+            </div>
+
+            <div class="footer-container">
+                <!-- 2. Massive Call To Action -->
+                <div class="footer-cta-area">
+                    <p class="cta-subtitle">Have a project or show in mind?</p>
+                    <a href="mailto:booking@9teen.com" class="cta-title">
+                        LET'S <span class="outline-text">CREATE</span> <span class="arrow-icon">↘</span>
+                    </a>
+                </div>
+
+                <div class="footer-divider"></div>
+
+                <!-- 3. Content Grid -->
+                <div class="footer-grid-layout">
+                    <!-- Brand Info -->
+                    <div class="f-column brand-info">
+                        <div class="f-logo-small">9TEEN</div>
+                        <p class="f-desc">
+                            Blending 90s Bollywood nostalgia with modern Western pop.
+                            Creating the soundtrack for your core memories.
+                        </p>
+                        <div class="f-location">
+                            <span class="dot"></span> VISAKHAPATNAM, INDIA
+                        </div>
+                    </div>
+
+                    <!-- Navigation -->
+                    <div class="f-column nav-links">
+                        <span class="f-header">SITEMAP</span>
+                        <ul class="link-list">
+                            <li><a href="#about" class="anim-link">The Band</a></li>
+                            <li><a href="#music" class="anim-link">Discography</a></li>
+                            <li><a href="#tour" class="anim-link">Live Shows</a></li>
+                            <li><a href="#gallery" class="anim-link">Visuals</a></li>
+                            <li><a href="#bento" class="anim-link">The Trio</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Socials (Creative Tags) -->
+                    <div class="f-column social-links-area">
+                        <span class="f-header">FOLLOW US</span>
+                        <div class="tag-cloud">
+                            <a href="https://www.instagram.com/the9teen__/" target="_blank"
+                                class="social-pill">INSTAGRAM</a>
+                            <a href="https://open.spotify.com/search/The%209teen" target="_blank"
+                                class="social-pill">SPOTIFY</a>
+                            <a href="https://www.youtube.com/@the9teen388" target="_blank"
+                                class="social-pill">YOUTUBE</a>
+                            <a href="https://www.facebook.com/the9teen" target="_blank" class="social-pill">FACEBOOK</a>
+                        </div>
+                    </div>
+
+                    <!-- Newsletter (Minimal) -->
+                    <div class="f-column newsletter-area">
+                        <span class="f-header">NEWSLETTER</span>
+                        <form class="minimal-form">
+                            <input type="email" placeholder="your@email.com" aria-label="Email">
+                            <button type="submit" aria-label="Submit">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- 4. Massive Bottom Logo (GRADIENT FADE) -->
+                <div class="footer-massive-logo">
+                    9TEEN
+                </div>
+
+                <!-- 5. Bottom Bar -->
+                <div class="footer-bottom-bar">
+                    <div class="copyright">© 2026 9TEEN OFFICIAL.</div>
+                    <div class="made-by">Made by <a href="https://hikity.xyz" target="_blank" rel="noopener noreferrer"
+                            class="hikity-link">HIKITY</a></div>
+                    <a href="#hero" class="back-to-top">BACK TO TOP ↑</a>
+                </div>
+            </div>
+        </section>
+
+
+    </main>
+
+    <script type="module" src="/main.js"></script>
+</body>
+
+</html>

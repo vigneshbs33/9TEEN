@@ -1,0 +1,1628 @@
+/* ============================================================
+   9TEEN — RESPONSIVE DESIGN SYSTEM (Full Rewrite)
+   Breakpoints: 1200px | 1024px | 768px | 480px | 360px
+   ============================================================ */
+
+/* ─── MOBILE MENU OVERLAY (Global, not in media query) ─── */
+/* ─── MOBILE MENU OVERLAY (Global, not in media query) ─── */
+.mobile-menu-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.97);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    z-index: 2000;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* Slide Animation */
+    transform: translateX(100%);
+    opacity: 1;
+    pointer-events: auto;
+    transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.mobile-menu-overlay.active {
+    transform: translateX(0);
+}
+
+/* Internal Close Button */
+.close-menu-btn {
+    position: absolute;
+    top: 24px;
+    right: 5vw;
+    /* Match container padding */
+    font-family: var(--font-primary);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.78rem;
+    color: #fff;
+    cursor: pointer;
+    padding: 10px 20px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 50px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    transition: background 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+
+.close-menu-btn:hover {
+    background: rgba(138, 3, 3, 0.15);
+    border-color: var(--blood-light);
+    color: var(--blood-light);
+}
+
+.mobile-nav-links {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    text-align: center;
+}
+
+.mobile-nav-link {
+    font-family: var(--font-secondary);
+    font-size: clamp(2.5rem, 10vw, 4rem);
+    color: #fff;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: -2px;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: color 0.3s ease;
+    padding: 8px 20px;
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.mobile-nav-link:hover,
+.mobile-nav-link:active {
+    color: var(--blood-light);
+}
+
+.menu-btn {
+    font-family: var(--font-primary);
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #fff;
+    cursor: pointer;
+    padding: 10px 20px;
+    min-height: 44px;
+    min-width: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 50px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    transition: background 0.25s ease, border-color 0.25s ease;
+    font-size: 0.78rem;
+}
+
+.menu-btn:hover {
+    background: rgba(255, 255, 255, 0.12);
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+.menu-btn.open {
+    background: rgba(138, 3, 3, 0.3);
+    border-color: var(--blood-light);
+}
+
+
+/* ─── LARGE DESKTOP (1200px and below) ─── */
+@media screen and (max-width: 1200px) {
+    :root {
+        --section-padding: 120px 6vw;
+    }
+
+    .music-grid {
+        gap: 60px;
+    }
+
+    .disk-visual,
+    .disk-wrapper {
+        width: 380px;
+        height: 380px;
+    }
+
+    .track-name {
+        font-size: 2.4rem;
+    }
+
+    .bento-grid {
+        grid-template-rows: repeat(2, 350px);
+    }
+}
+
+/* ─── TABLET & SMALL LAPTOPS (1024px and below) ─── */
+@media screen and (max-width: 1024px) {
+    :root {
+        --section-padding: 100px 5vw;
+    }
+
+    /* Navbar — keep links visible on tablets/laptops */
+
+    nav {
+        padding: 20px 5vw;
+    }
+
+    /* Hero */
+    .hero-title {
+        font-size: clamp(5rem, 18vw, 12rem);
+        letter-spacing: -4px;
+    }
+
+    /* Section Title */
+    .section-title {
+        font-size: clamp(3rem, 7vw, 6rem);
+        letter-spacing: -3px;
+        margin-bottom: 40px;
+    }
+
+    /* Music Section */
+    .music-grid {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    .music-visual {
+        order: -1;
+        min-height: 450px;
+    }
+
+    .disk-visual,
+    .disk-wrapper {
+        width: 320px;
+        height: 320px;
+    }
+
+    .track-name {
+        font-size: 2rem;
+    }
+
+    /* Bento Grid */
+    .bento-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: auto;
+        gap: 20px;
+    }
+
+    .bento-large {
+        grid-column: span 2;
+        grid-row: span 1;
+    }
+
+    .bento-wide {
+        grid-column: span 2;
+    }
+
+    .bento-item {
+        height: 280px;
+    }
+
+    /* Gallery Grid */
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        height: auto;
+        gap: 15px;
+    }
+
+    .gallery-item {
+        height: 280px;
+    }
+
+    /* Tour Dates */
+    .tour-date {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto auto;
+        gap: 10px 20px;
+        padding: 25px 0;
+    }
+
+    .tour-date .city {
+        font-size: 1.8rem;
+    }
+
+    .ticket-btn {
+        grid-column: span 2;
+        width: 100%;
+        max-width: 200px;
+    }
+
+    /* Reveal Text */
+    .reveal-text {
+        font-size: clamp(3rem, 6vw, 5rem);
+    }
+
+    /* Footer CTA */
+    .cta-title {
+        font-size: clamp(4rem, 10vw, 8rem);
+    }
+
+    .footer-grid-layout {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+    }
+
+    .footer-massive-logo {
+        font-size: 25vw;
+    }
+}
+
+/* ─── MOBILE (768px and below) ─── */
+@media screen and (max-width: 768px) {
+    :root {
+        --section-padding: 80px 5vw;
+    }
+
+    /* Global */
+    .content-section {
+        min-height: auto;
+        padding: 80px 5vw;
+    }
+
+    /* Navbar */
+    nav {
+        padding: 16px 5vw;
+    }
+
+    .logo {
+        font-size: 1.3rem;
+    }
+
+    /* Hero */
+    .hero-title {
+        font-size: clamp(4rem, 22vw, 8rem);
+        letter-spacing: -3px;
+        -webkit-text-stroke: 1.5px #fff !important;
+    }
+
+    /* Section Title */
+    .section-title {
+        font-size: clamp(2.5rem, 10vw, 4.5rem);
+        letter-spacing: -2px;
+        margin-bottom: 30px;
+    }
+
+    /* ── About Section ── */
+    .about-creative-wrapper {
+        min-height: auto;
+        padding: 20px 0;
+    }
+
+    .about-content-layer {
+        flex-direction: column;
+        gap: 30px;
+        align-items: flex-start;
+    }
+
+    .about-visual-parallax {
+        flex: none;
+        width: 100%;
+        max-width: 100%;
+        height: 55vw;
+        min-height: 200px;
+        aspect-ratio: unset;
+        transform: none !important;
+    }
+
+    .about-text-block {
+        width: 100%;
+    }
+
+    .massive-bg-text {
+        font-size: clamp(8rem, 45vw, 20rem);
+        opacity: 0.06;
+    }
+
+    .lead-text {
+        font-size: clamp(1.1rem, 4vw, 1.5rem);
+        line-height: 1.5;
+    }
+
+    .sub-text {
+        font-size: clamp(0.9rem, 3.5vw, 1.1rem);
+    }
+
+    /* ── Music Section ── */
+    .music-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 40px 0;
+    }
+
+    .music-visual {
+        min-height: auto;
+        padding: 20px 0;
+    }
+
+    .disk-visual,
+    .disk-wrapper {
+        width: 240px;
+        height: 240px;
+    }
+
+    .track-item {
+        padding: 18px 0;
+    }
+
+    .track-name {
+        font-size: clamp(1.2rem, 5vw, 1.8rem);
+        letter-spacing: -0.5px;
+    }
+
+    .track-num {
+        font-size: 0.9rem;
+        width: 50px;
+    }
+
+    .track-time {
+        font-size: 0.9rem;
+    }
+
+    .active-track-name {
+        font-size: 1.2rem;
+    }
+
+    .track-info-floating {
+        position: relative;
+        bottom: auto;
+        margin-top: 20px;
+    }
+
+    /* ── 3D Circular Gallery — Mobile Flat Mode ── */
+    #circular-gallery {
+        height: auto !important;
+        min-height: auto;
+        overflow: hidden;
+        padding: 60px 0;
+    }
+
+    .gallery-sticky-container {
+        position: relative !important;
+        height: auto !important;
+        perspective: none !important;
+        overflow-x: auto;
+        overflow-y: hidden;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: flex-start;
+        padding: 20px 5vw;
+        gap: 16px;
+    }
+
+    .gallery-sticky-container::-webkit-scrollbar {
+        display: none;
+    }
+
+    .circular-gallery-viewport {
+        position: relative !important;
+        width: max-content;
+        height: auto !important;
+        transform: none !important;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 16px;
+    }
+
+    .circular-gallery-track {
+        position: relative !important;
+        width: max-content;
+        height: auto !important;
+        transform: none !important;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 16px;
+        transform-style: flat !important;
+    }
+
+    .gallery-card {
+        position: relative !important;
+        transform: none !important;
+        opacity: 1 !important;
+        width: 65vw;
+        max-width: 260px;
+        height: 80vw;
+        max-height: 340px;
+        margin: 0 !important;
+        flex-shrink: 0;
+        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .gallery-card:active {
+        transform: scale(0.97) !important;
+    }
+
+    /* ── Bento Grid ── */
+    .bento-grid {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        gap: 16px;
+    }
+
+    .bento-large,
+    .bento-wide {
+        grid-column: span 1;
+        grid-row: span 1;
+    }
+
+    .bento-item {
+        height: 240px;
+    }
+
+    /* ── Marquee ── */
+    .marquee-content span {
+        font-size: clamp(2rem, 8vw, 4rem) !important;
+    }
+
+    .marquee-section-multi {
+        overflow: hidden;
+    }
+
+    /* ── Hybrid Scroll Cards — Mobile Vertical Stack ── */
+    #hybrid {
+        height: auto !important;
+    }
+
+    .hybrid-scroll-container {
+        height: auto !important;
+        overflow: visible !important;
+    }
+
+    .hybrid-wrapper {
+        flex-direction: column !important;
+        width: 100% !important;
+        gap: 20px !important;
+        padding: 40px 5vw !important;
+        transform: none !important;
+    }
+
+    .hybrid-card {
+        width: 100% !important;
+        height: 60vw !important;
+        min-height: 200px;
+        max-height: 320px;
+    }
+
+    .card-text {
+        font-size: clamp(3rem, 12vw, 5rem);
+    }
+
+    /* ── Tour Dates ── */
+    .tour-date {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+        padding: 24px 0;
+    }
+
+    .tour-date .city {
+        font-size: clamp(1.5rem, 6vw, 2rem);
+    }
+
+    .tour-date .venue {
+        font-size: 0.9rem;
+    }
+
+    .tour-date .date {
+        font-size: 0.9rem;
+    }
+
+    .ticket-btn {
+        margin-top: 8px;
+        width: 100%;
+        padding: 14px 20px;
+        font-size: 0.8rem;
+        min-height: 44px;
+    }
+
+    /* ── Gallery Grid ── */
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        height: auto;
+        gap: 10px;
+    }
+
+    .gallery-item {
+        height: 45vw;
+    }
+
+    /* ── Reveal Text ── */
+    .reveal-text {
+        font-size: clamp(2rem, 8vw, 4rem);
+        line-height: 1.1;
+    }
+
+    /* ── Footer ── */
+    .footer-ticker span {
+        font-size: clamp(1rem, 4vw, 1.5rem);
+    }
+
+    .cta-subtitle {
+        font-size: 0.85rem;
+    }
+
+    .cta-title {
+        font-size: clamp(3rem, 14vw, 6rem);
+        line-height: 0.9;
+        word-break: break-word;
+    }
+
+    .footer-grid-layout {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .footer-massive-logo {
+        font-size: clamp(20vw, 30vw, 40vw);
+        height: auto;
+        line-height: 1;
+        padding-bottom: 10px;
+    }
+
+    .footer-bottom-bar {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+    }
+
+    .f-logo-small {
+        font-size: 1.5rem;
+    }
+
+    /* ── Loader ── */
+    .loader-text {
+        font-size: clamp(4rem, 18vw, 8rem);
+    }
+
+    .loader-content {
+        width: 80vw;
+        max-width: 300px;
+    }
+}
+
+/* ─── SMALL MOBILE (480px and below) ─── */
+@media screen and (max-width: 480px) {
+    :root {
+        --section-padding: 60px 5vw;
+    }
+
+    /* Hero */
+    .hero-title {
+        font-size: clamp(3.5rem, 24vw, 6rem);
+        -webkit-text-stroke: 1px #fff !important;
+        letter-spacing: -2px;
+    }
+
+    /* Section Title */
+    .section-title {
+        font-size: clamp(2rem, 11vw, 3.5rem);
+        letter-spacing: -1.5px;
+    }
+
+    /* About */
+    .about-visual-parallax {
+        height: 65vw;
+    }
+
+    /* Music */
+    .disk-visual,
+    .disk-wrapper {
+        width: 200px;
+        height: 200px;
+    }
+
+    .track-name {
+        font-size: clamp(1rem, 4.5vw, 1.5rem);
+    }
+
+    .track-item {
+        padding: 14px 0;
+    }
+
+    /* Gallery Cards */
+    .gallery-card {
+        width: 75vw;
+        max-width: 240px;
+        height: 90vw;
+        max-height: 300px;
+    }
+
+    /* Bento */
+    .bento-item {
+        height: 200px;
+    }
+
+    /* Hybrid Cards */
+    .hybrid-card {
+        height: 70vw !important;
+    }
+
+    /* Marquee */
+    .marquee-content span {
+        font-size: clamp(1.8rem, 7vw, 3rem) !important;
+    }
+
+    /* Tour */
+    .tour-date .city {
+        font-size: clamp(1.3rem, 5.5vw, 1.8rem);
+    }
+
+    /* Gallery Grid */
+    .gallery-item {
+        height: 48vw;
+    }
+
+    /* Reveal Text */
+    .reveal-text {
+        font-size: clamp(1.6rem, 7vw, 3rem);
+    }
+
+    /* Footer */
+    .cta-title {
+        font-size: clamp(2.5rem, 13vw, 5rem);
+    }
+
+    .footer-massive-logo {
+        font-size: 35vw;
+    }
+}
+
+/* ─── EXTRA SMALL MOBILE (360px and below) ─── */
+@media screen and (max-width: 360px) {
+    .hero-title {
+        font-size: 22vw;
+        -webkit-text-stroke: 1px #fff !important;
+    }
+
+    .section-title {
+        font-size: 9vw;
+    }
+
+    .track-name {
+        font-size: 4vw;
+    }
+
+    .disk-visual,
+    .disk-wrapper {
+        width: 170px;
+        height: 170px;
+    }
+
+    .gallery-card {
+        width: 80vw;
+        height: 95vw;
+    }
+
+    .cta-title {
+        font-size: 12vw;
+    }
+}
+
+/* ─── LANDSCAPE PHONE ─── */
+@media screen and (max-width: 900px) and (orientation: landscape) {
+    .hero-section {
+        height: 100svh;
+    }
+
+    canvas#hero-canvas {
+        height: 100svh;
+    }
+
+    .content-section {
+        min-height: auto;
+        padding: 60px 5vw;
+    }
+
+    .about-visual-parallax {
+        height: 40vw;
+    }
+
+    .disk-visual,
+    .disk-wrapper {
+        width: 200px;
+        height: 200px;
+    }
+
+    .hybrid-card {
+        height: 50vw !important;
+    }
+
+    .gallery-card {
+        width: 40vw;
+        max-width: 220px;
+        height: 50vw;
+        max-height: 280px;
+    }
+}
+
+/* ─── TOUCH DEVICE IMPROVEMENTS ─── */
+@media (hover: none) and (pointer: coarse) {
+
+    /* Hide desktop cursor */
+    .cursor,
+    .cursor-trail {
+        display: none !important;
+    }
+
+    /* Larger tap targets */
+    .ticket-btn,
+    .menu-btn,
+    .mobile-nav-link,
+    .social-pill,
+    .track-item,
+    .back-to-top {
+        min-height: 44px;
+        touch-action: manipulation;
+    }
+
+    /* Remove hover-only effects that don't work on touch */
+    .tour-hover-img {
+        display: none !important;
+    }
+
+    /* Better tap feedback */
+    .track-item:active {
+        background: linear-gradient(90deg, rgba(138, 3, 3, 0.3), transparent);
+        padding-left: 15px;
+    }
+
+    .bento-item:active {
+        transform: scale(0.98);
+    }
+
+    .gallery-card:active {
+        opacity: 0.85;
+    }
+
+    /* Ensure gallery sticky container scrolls on touch */
+    .gallery-sticky-container {
+        -webkit-overflow-scrolling: touch;
+        scroll-snap-type: x mandatory;
+    }
+
+    .gallery-card {
+        scroll-snap-align: center;
+    }
+}
+
+/* ─── SAFE AREA (iPhone notch/home bar) ─── */
+@supports (padding: env(safe-area-inset-bottom)) {
+    nav {
+        padding-top: max(16px, env(safe-area-inset-top));
+    }
+
+    .footer-bottom-bar {
+        padding-bottom: max(20px, env(safe-area-inset-bottom));
+    }
+
+    .mobile-menu-overlay {
+        padding-bottom: env(safe-area-inset-bottom);
+    }
+}
+
+
+/* ============================================================
+   9TEEN — PHONE-SPECIFIC PREMIUM ANIMATIONS
+   All triggered via .in-view class added by IntersectionObserver
+   ============================================================ */
+
+/* ─── GLOBAL ANIMATION KEYFRAMES ─── */
+
+/* Hero: letter reveal */
+@keyframes heroLetterReveal {
+    0% {
+        opacity: 0;
+        transform: translateY(60px) skewY(8deg);
+        filter: blur(8px);
+    }
+
+    60% {
+        opacity: 1;
+        filter: blur(0);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0) skewY(0deg);
+        filter: blur(0);
+    }
+}
+
+/* Hero: title glow pulse */
+@keyframes titleGlowPulse {
+
+    0%,
+    100% {
+        filter: drop-shadow(0 0 10px rgba(255, 0, 0, 0.3));
+    }
+
+    50% {
+        filter: drop-shadow(0 0 35px rgba(255, 0, 0, 0.9)) drop-shadow(0 0 60px rgba(255, 0, 0, 0.4));
+    }
+}
+
+/* About: image clip-path reveal */
+@keyframes imageRevealUp {
+    0% {
+        clip-path: inset(100% 0 0 0);
+    }
+
+    100% {
+        clip-path: inset(0% 0 0 0);
+    }
+}
+
+/* About: text slide in from right */
+@keyframes slideInRight {
+    0% {
+        opacity: 0;
+        transform: translateX(50px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* About: separator line grow */
+@keyframes lineGrow {
+    0% {
+        width: 0;
+        opacity: 0;
+    }
+
+    100% {
+        width: 80px;
+        opacity: 1;
+    }
+}
+
+/* Music: disk glow ring pulse */
+@keyframes ringPulse {
+    0% {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 0.6;
+    }
+
+    50% {
+        transform: translate(-50%, -50%) scale(1.25);
+        opacity: 0.2;
+    }
+
+    100% {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 0.6;
+    }
+}
+
+/* Music: track items slide in from left */
+@keyframes trackSlideIn {
+    0% {
+        opacity: 0;
+        transform: translateX(-40px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Gallery: card entrance */
+@keyframes cardEntrance {
+    0% {
+        opacity: 0;
+        transform: translateY(50px) scale(0.9);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Bento: staggered reveal */
+@keyframes bentoReveal {
+    0% {
+        opacity: 0;
+        transform: translateY(40px) scale(0.96);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Bento: label slide up */
+@keyframes labelSlideUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Hybrid cards: scale reveal */
+@keyframes cardReveal {
+    0% {
+        opacity: 0;
+        transform: scale(0.88) translateY(30px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+/* Hybrid cards: red top line draw */
+@keyframes lineDrawRight {
+    0% {
+        width: 0;
+        opacity: 0;
+    }
+
+    100% {
+        width: 100%;
+        opacity: 1;
+    }
+}
+
+/* Tour: slide in from right */
+@keyframes tourSlideIn {
+    0% {
+        opacity: 0;
+        transform: translateX(60px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Tour: ticket button pulse */
+@keyframes btnPulse {
+
+    0%,
+    100% {
+        box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.4);
+    }
+
+    50% {
+        box-shadow: 0 0 0 10px rgba(255, 255, 255, 0);
+    }
+}
+
+/* Tour: city image accordion open */
+@keyframes accordionOpen {
+    0% {
+        max-height: 0;
+        opacity: 0;
+    }
+
+    100% {
+        max-height: 200px;
+        opacity: 1;
+    }
+}
+
+/* Reveal text: glitch flash */
+@keyframes textGlitch {
+    0% {
+        transform: skewX(0deg);
+        color: rgba(255, 255, 255, 0.1);
+    }
+
+    20% {
+        transform: skewX(-6deg);
+        color: rgba(255, 0, 0, 0.8);
+    }
+
+    40% {
+        transform: skewX(4deg);
+        color: rgba(255, 255, 255, 0.9);
+    }
+
+    60% {
+        transform: skewX(-2deg);
+        color: rgba(255, 0, 0, 0.5);
+    }
+
+    80% {
+        transform: skewX(1deg);
+        color: rgba(255, 255, 255, 1);
+    }
+
+    100% {
+        transform: skewX(0deg);
+        color: rgba(255, 255, 255, 1);
+    }
+}
+
+/* Reveal text: underline draw */
+@keyframes underlineDraw {
+    0% {
+        width: 0;
+        opacity: 0;
+    }
+
+    100% {
+        width: 100%;
+        opacity: 1;
+    }
+}
+
+/* Footer: word reveal */
+@keyframes wordReveal {
+    0% {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Footer: social pill bounce */
+@keyframes pillBounce {
+    0% {
+        opacity: 0;
+        transform: scale(0.6) translateY(20px);
+    }
+
+    60% {
+        transform: scale(1.1) translateY(-4px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+/* Footer: massive logo shimmer */
+@keyframes logoShimmer {
+    0% {
+        background-position: -200% center;
+    }
+
+    100% {
+        background-position: 200% center;
+    }
+}
+
+/* Section background pulse */
+@keyframes sectionPulse {
+
+    0%,
+    100% {
+        background-color: #000;
+    }
+
+    50% {
+        background-color: #0a0000;
+    }
+}
+
+
+/* ============================================================
+   MOBILE-ONLY ANIMATION STYLES  (≤768px)
+   ============================================================ */
+@media screen and (max-width: 768px) {
+
+    /* ── Navbar — hamburger on mobile only ── */
+    .links {
+        display: none !important;
+    }
+
+    .menu-btn {
+        display: flex !important;
+    }
+
+    nav {
+        padding: 14px 5vw;
+    }
+
+    /* ── 1. HERO ── */
+    .hero-letter {
+        display: inline-block;
+        opacity: 0;
+        animation: heroLetterReveal 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    .hero-letter:nth-child(1) {
+        animation-delay: 0.05s;
+    }
+
+    .hero-letter:nth-child(2) {
+        animation-delay: 0.15s;
+    }
+
+    .hero-letter:nth-child(3) {
+        animation-delay: 0.25s;
+    }
+
+    .hero-letter:nth-child(4) {
+        animation-delay: 0.35s;
+    }
+
+    .hero-letter:nth-child(5) {
+        animation-delay: 0.45s;
+    }
+
+    /* Glow pulse on hero title — always on mobile */
+    .hero-title {
+        animation: titleGlowPulse 3s ease-in-out infinite;
+        animation-delay: 1s;
+    }
+
+    /* ── 2. ABOUT ── */
+    /* Image reveal — triggered by .in-view on .about-content-layer */
+    .about-content-layer .image-reveal-mask {
+        clip-path: inset(100% 0 0 0);
+        transition: none;
+    }
+
+    .about-content-layer.in-view .image-reveal-mask {
+        animation: imageRevealUp 1s cubic-bezier(0.16, 1, 0.3, 1) 0.1s forwards;
+    }
+
+    .about-text-block .lead-text {
+        opacity: 0;
+        transform: translateX(50px);
+    }
+
+    .about-content-layer.in-view .lead-text {
+        animation: slideInRight 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.4s forwards;
+    }
+
+    .about-text-block .sub-text {
+        opacity: 0;
+        transform: translateX(50px);
+    }
+
+    .about-content-layer.in-view .sub-text {
+        animation: slideInRight 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.6s forwards;
+    }
+
+    .separator-line {
+        width: 0;
+        opacity: 0;
+    }
+
+    .about-content-layer.in-view .separator-line {
+        animation: lineGrow 0.6s ease 0.5s forwards;
+    }
+
+    /* ── 3. MUSIC ── */
+    /* Disk glow ring */
+    .disk-wrapper {
+        position: relative;
+    }
+
+    .disk-wrapper::before {
+        content: '';
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 120%;
+        height: 120%;
+        border-radius: 50% !important;
+        background: radial-gradient(circle, rgba(255, 0, 0, 0.25) 0%, transparent 70%);
+        animation: ringPulse 2.5s ease-in-out infinite;
+        pointer-events: none;
+        z-index: 0;
+    }
+
+    /* Track items slide in */
+    .track-item {
+        opacity: 0;
+        transform: translateX(-40px);
+        transition: none;
+    }
+
+    .track-item.in-view {
+        animation: trackSlideIn 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    .track-item:nth-child(1).in-view {
+        animation-delay: 0s;
+    }
+
+    .track-item:nth-child(2).in-view {
+        animation-delay: 0.08s;
+    }
+
+    .track-item:nth-child(3).in-view {
+        animation-delay: 0.16s;
+    }
+
+    .track-item:nth-child(4).in-view {
+        animation-delay: 0.24s;
+    }
+
+    .track-item:nth-child(5).in-view {
+        animation-delay: 0.32s;
+    }
+
+    .track-item:nth-child(6).in-view {
+        animation-delay: 0.40s;
+    }
+
+    /* Track tap feedback */
+    .track-item:active {
+        background: linear-gradient(90deg, rgba(138, 3, 3, 0.4), transparent) !important;
+        border-bottom-color: var(--blood-light) !important;
+        padding-left: 15px !important;
+    }
+
+    /* ── 4. GALLERY ── */
+    /* Card entrance stagger */
+    .gallery-card {
+        opacity: 0;
+        transform: translateY(50px) scale(0.9);
+    }
+
+    .gallery-card.in-view {
+        animation: cardEntrance 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    .gallery-card:nth-child(1).in-view {
+        animation-delay: 0s;
+    }
+
+    .gallery-card:nth-child(2).in-view {
+        animation-delay: 0.06s;
+    }
+
+    .gallery-card:nth-child(3).in-view {
+        animation-delay: 0.12s;
+    }
+
+    .gallery-card:nth-child(4).in-view {
+        animation-delay: 0.18s;
+    }
+
+    .gallery-card:nth-child(5).in-view {
+        animation-delay: 0.24s;
+    }
+
+    .gallery-card:nth-child(6).in-view {
+        animation-delay: 0.30s;
+    }
+
+    .gallery-card:nth-child(7).in-view {
+        animation-delay: 0.36s;
+    }
+
+    .gallery-card:nth-child(8).in-view {
+        animation-delay: 0.42s;
+    }
+
+    .gallery-card:nth-child(9).in-view {
+        animation-delay: 0.48s;
+    }
+
+    .gallery-card:nth-child(10).in-view {
+        animation-delay: 0.54s;
+    }
+
+    .gallery-card:nth-child(11).in-view {
+        animation-delay: 0.60s;
+    }
+
+    /* Active snapped card glow */
+    .gallery-card.snap-active {
+        box-shadow: 0 0 30px rgba(255, 0, 0, 0.6), 0 0 60px rgba(255, 0, 0, 0.2) !important;
+        transform: scale(1.04) !important;
+        transition: box-shadow 0.3s ease, transform 0.3s ease;
+    }
+
+    /* ── 5. MARQUEE ── */
+    /* Hide 3rd row on mobile */
+    .rotate-zero {
+        display: none;
+    }
+
+    .marquee-section-multi {
+        height: 55vh;
+        animation: sectionPulse 4s ease-in-out infinite;
+    }
+
+    /* ── 6. HYBRID CARDS ── */
+    .hybrid-card {
+        opacity: 0;
+        transform: scale(0.88) translateY(30px);
+        position: relative;
+    }
+
+    .hybrid-card::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        height: 3px;
+        width: 0;
+        background: var(--blood-light);
+        z-index: 10;
+        opacity: 0;
+    }
+
+    .hybrid-card.in-view {
+        animation: cardReveal 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    .hybrid-card.in-view::before {
+        animation: lineDrawRight 0.8s ease 0.4s forwards;
+    }
+
+    .hybrid-card:nth-child(1).in-view {
+        animation-delay: 0s;
+    }
+
+    .hybrid-card:nth-child(2).in-view {
+        animation-delay: 0.12s;
+    }
+
+    .hybrid-card:nth-child(3).in-view {
+        animation-delay: 0.24s;
+    }
+
+    .hybrid-card:nth-child(4).in-view {
+        animation-delay: 0.36s;
+    }
+
+    /* Card text letter-spacing expand */
+    .hybrid-card .card-text {
+        letter-spacing: -8px;
+        transition: letter-spacing 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .hybrid-card.in-view .card-text {
+        letter-spacing: -2px;
+        transition-delay: 0.3s;
+    }
+
+    /* ── 7. BENTO GRID ── */
+    .bento-item {
+        opacity: 0;
+        transform: translateY(40px) scale(0.96);
+    }
+
+    .bento-item.in-view {
+        animation: bentoReveal 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    .bento-item:nth-child(1).in-view {
+        animation-delay: 0s;
+    }
+
+    .bento-item:nth-child(2).in-view {
+        animation-delay: 0.1s;
+    }
+
+    .bento-item:nth-child(3).in-view {
+        animation-delay: 0.2s;
+    }
+
+    .bento-item:nth-child(4).in-view {
+        animation-delay: 0.3s;
+    }
+
+    .bento-item .bento-label {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    .bento-item.in-view .bento-label {
+        animation: labelSlideUp 0.5s ease 0.5s forwards;
+    }
+
+    .bento-item:active {
+        transform: scale(0.97) !important;
+        transition: transform 0.15s ease;
+    }
+
+    /* ── 8. TOUR DATES ── */
+    .tour-date {
+        opacity: 0;
+        transform: translateX(60px);
+    }
+
+    .tour-date.in-view {
+        animation: tourSlideIn 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    .tour-date:nth-child(1).in-view {
+        animation-delay: 0s;
+    }
+
+    .tour-date:nth-child(2).in-view {
+        animation-delay: 0.1s;
+    }
+
+    .tour-date:nth-child(3).in-view {
+        animation-delay: 0.2s;
+    }
+
+    .tour-date:nth-child(4).in-view {
+        animation-delay: 0.3s;
+    }
+
+    .ticket-btn {
+        animation: btnPulse 2s ease-in-out infinite;
+        animation-delay: 1s;
+    }
+
+    /* City image accordion (mobile tap-to-expand) */
+    .city-img-mobile {
+        max-height: 0;
+        overflow: hidden;
+        opacity: 0;
+        transition: max-height 0.5s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.4s ease;
+        width: 100%;
+        margin-top: 0;
+    }
+
+    .city-img-mobile img {
+        width: 100%;
+        height: 160px;
+        object-fit: cover;
+        display: block;
+        border: 1px solid var(--blood-light);
+        margin-top: 12px;
+    }
+
+    .tour-date.expanded .city-img-mobile {
+        max-height: 200px;
+        opacity: 1;
+    }
+
+    /* ── 9. REVEAL TEXT ── */
+    .reveal-text span {
+        position: relative;
+        display: inline-block;
+    }
+
+    .reveal-text span.in-view {
+        animation: textGlitch 0.6s ease forwards;
+    }
+
+    .reveal-text span:nth-child(1).in-view {
+        animation-delay: 0s;
+    }
+
+    .reveal-text span:nth-child(2).in-view {
+        animation-delay: 0.15s;
+    }
+
+    .reveal-text span:nth-child(3).in-view {
+        animation-delay: 0.3s;
+    }
+
+    /* Red underline after reveal */
+    .reveal-text span::after {
+        content: '';
+        position: absolute;
+        bottom: -4px;
+        left: 0;
+        height: 2px;
+        width: 0;
+        background: var(--blood-light);
+        opacity: 0;
+    }
+
+    .reveal-text span.in-view::after {
+        animation: underlineDraw 0.5s ease 0.5s forwards;
+    }
+
+    /* ── 10. FOOTER ── */
+    /* CTA word reveal */
+    .cta-title {
+        overflow: hidden;
+    }
+
+    .footer-cta-area.in-view .cta-title {
+        animation: wordReveal 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.2s forwards;
+        opacity: 0;
+    }
+
+    .footer-cta-area.in-view .cta-subtitle {
+        animation: wordReveal 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0s forwards;
+        opacity: 0;
+    }
+
+    /* Social pills bounce */
+    .social-pill {
+        opacity: 0;
+        transform: scale(0.6) translateY(20px);
+    }
+
+    .social-pill.in-view {
+        animation: pillBounce 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+    }
+
+    .social-pill:nth-child(1).in-view {
+        animation-delay: 0s;
+    }
+
+    .social-pill:nth-child(2).in-view {
+        animation-delay: 0.08s;
+    }
+
+    .social-pill:nth-child(3).in-view {
+        animation-delay: 0.16s;
+    }
+
+    .social-pill:nth-child(4).in-view {
+        animation-delay: 0.24s;
+    }
+
+    /* Massive logo shimmer */
+    .footer-massive-logo {
+        background: linear-gradient(90deg,
+                rgba(255, 255, 255, 0.05) 0%,
+                rgba(255, 255, 255, 0.25) 30%,
+                rgba(255, 255, 255, 0.5) 50%,
+                rgba(255, 255, 255, 0.25) 70%,
+                rgba(255, 255, 255, 0.05) 100%);
+        background-size: 200% auto;
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+        animation: logoShimmer 4s linear infinite;
+    }
+
+    /* Newsletter focus glow */
+    .minimal-form input:focus {
+        outline: none;
+        border-bottom: 2px solid var(--blood-light);
+        box-shadow: 0 4px 15px rgba(255, 0, 0, 0.2);
+        transition: border-color 0.3s, box-shadow 0.3s;
+    }
+}
+
+/* ─── SMALL PHONE ANIMATION TWEAKS (≤480px) ─── */
+@media screen and (max-width: 480px) {
+    .hero-letter {
+        animation-duration: 0.6s;
+    }
+
+    .hybrid-card .card-text {
+        letter-spacing: -6px;
+    }
+
+    .hybrid-card.in-view .card-text {
+        letter-spacing: -1px;
+    }
+
+    .gallery-card.snap-active {
+        box-shadow: 0 0 20px rgba(255, 0, 0, 0.5), 0 0 40px rgba(255, 0, 0, 0.15) !important;
+    }
+}
